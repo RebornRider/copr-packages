@@ -9,8 +9,8 @@
 %global crate atuin
 
 Name:           rust-atuin
-Version:        18.25.1
-Release:        %autorelease -e 2
+Version:        18.26.0
+Release:        %autorelease -e 1
 Summary:        Atuin - magical shell history
 
 License:        MIT
@@ -59,9 +59,9 @@ License:        ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND (0BSD OR MIT OR Apach
 %cargo_prep -v vendor
 
 %build
-%cargo_build -f client,clipboard,daemon
-%{cargo_license_summary -f client,clipboard,daemon}
-%{cargo_license -f client,clipboard,daemon} > LICENSE.dependencies
+%cargo_build -f client,daemon
+%{cargo_license_summary -f client,daemon}
+%{cargo_license -f client,daemon} > LICENSE.dependencies
 %{cargo_vendor_manifest}
 # generate completions
 target/release/%{crate} gen-completions -s bash -o .
@@ -69,7 +69,7 @@ target/release/%{crate} gen-completions -s zsh -o .
 target/release/%{crate} gen-completions -s fish -o .
 
 %install
-%cargo_install -f client,clipboard,daemon
+%cargo_install -f client,daemon
 # install shell completions
 install -Dpm0644 %{crate}.bash \
     %{buildroot}/%{bash_completions_dir}/%{crate}.bash
@@ -84,7 +84,7 @@ install -Dpm0644 _%{crate} \
 # * failing without internet
 # * failing without internet
 # * failing without internet
-%{cargo_test -f client,clipboard,daemon -- --bins -- %{shrink:
+%{cargo_test -f client,daemon -- --bins -- %{shrink:
     --skip multi_user_test
     --skip registration
     --skip change_password

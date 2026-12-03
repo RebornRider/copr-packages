@@ -7,7 +7,7 @@ extra-files = [
 
 [features]
 enable-all = false
-enable = ["client", "daemon", "clipboard"]
+enable = ["client", "daemon"]
 
 [tests]
 run = [
