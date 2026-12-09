@@ -91,7 +91,7 @@ find . -name *.so -type f -exec chmod 0755 {} \;
 install -D -m 0644 docs/_build/man/borg*.1* %{buildroot}%{_mandir}/man1/borg.1
 
 # add shell completions
-#%define bash_compdir %(pkg-config --variable=completionsdir bash-completion)
+#%%define bash_compdir %%(pkg-config --variable=completionsdir bash-completion)
 %define bash_compdir %{_prefix}/share/bash-completion/completions
 %define zsh_compdir %{_prefix}/share/zsh/site-functions
 %define fish_compdir %{_prefix}/share/fish/completions
