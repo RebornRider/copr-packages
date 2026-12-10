@@ -1,9 +1,12 @@
---- atuin-18.26.0/Cargo.toml	2006-07-24T01:21:28+00:00
-+++ atuin-18.26.0/Cargo.toml	2026-12-03T10:33:59.715443+00:00
-@@ -493,15 +493,6 @@
+--- atuin-18.27.0/Cargo.toml	2006-07-24T01:21:28+00:00
++++ atuin-18.27.0/Cargo.toml	2026-12-10T14:08:19.371976+00:00
+@@ -541,18 +541,6 @@
  
  [target."cfg(unix)".dev-dependencies.portable-pty]
  version = "0.9"
+-
+-[target."cfg(windows)".dependencies.tree-sitter-powershell]
+-version = "0.26"
 -
 -[target."cfg(windows)".dependencies.windows-sys]
 -version = "0.61"
@@ -16,7 +19,7 @@
  
  [lints.clippy]
  as_ptr_cast_mut = "warn"
-@@ -616,3 +607,4 @@
+@@ -667,3 +655,4 @@
  verbose_bit_mask = "warn"
  while_float = "warn"
  wildcard_imports = "warn"

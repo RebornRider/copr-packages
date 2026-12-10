@@ -9,7 +9,7 @@
 %global crate atuin
 
 Name:           rust-atuin
-Version:        18.26.0
+Version:        18.27.0
 Release:        %autorelease -e 1
 Summary:        Atuin - magical shell history
 
