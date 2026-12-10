@@ -20,6 +20,8 @@ skip = [
 	"change_password",
 	"sync",
 	"command::client::wrapped::player::compose::tests::choice_without_options_panics",
+	"command::client::wrapped::player::terminal::",
+	"command::client::wrapped::player::tmux::",
 ]
 
 comments = [
@@ -28,6 +30,8 @@ comments = [
 	"failing without internet",
 	"failing without internet",
 	"relies on a debug_assert!, which release builds compile out",
+	"flaky: terminal tests share output with parallel tests (guard_restores_on_drop sees a stray erase)",
+	"spawns tmux and kills processes; timing-dependent in build environments",
 ]
  
 [scripts]

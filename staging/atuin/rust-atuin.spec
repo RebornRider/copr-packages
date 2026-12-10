@@ -10,7 +10,7 @@
 
 Name:           rust-atuin
 Version:        18.27.0
-Release:        %autorelease -e 2
+Release:        %autorelease -e 3
 Summary:        Atuin - magical shell history
 
 License:        MIT
@@ -80,16 +80,14 @@ install -Dpm0644 _%{crate} \
 
 %if %{with check}
 %check
-# * failing without internet
-# * failing without internet
-# * failing without internet
-# * failing without internet
 %{cargo_test -f client,daemon -- --bins -- %{shrink:
     --skip multi_user_test
     --skip registration
     --skip change_password
     --skip sync
     --skip command::client::wrapped::player::compose::tests::choice_without_options_panics
+    --skip command::client::wrapped::player::terminal::
+    --skip command::client::wrapped::player::tmux::
 }}
 %endif
 
