@@ -10,7 +10,7 @@
 
 Name:           rust-atuin
 Version:        18.27.0
-Release:        %autorelease -e 1
+Release:        %autorelease -e 2
 Summary:        Atuin - magical shell history
 
 License:        MIT
@@ -89,6 +89,7 @@ install -Dpm0644 _%{crate} \
     --skip registration
     --skip change_password
     --skip sync
+    --skip command::client::wrapped::player::compose::tests::choice_without_options_panics
 }}
 %endif
 

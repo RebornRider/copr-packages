@@ -19,6 +19,7 @@ skip = [
 	"registration",
 	"change_password",
 	"sync",
+	"command::client::wrapped::player::compose::tests::choice_without_options_panics",
 ]
 
 comments = [
@@ -26,6 +27,7 @@ comments = [
 	"failing without internet",
 	"failing without internet",
 	"failing without internet",
+	"relies on a debug_assert!, which release builds compile out",
 ]
  
 [scripts]
@@ -45,4 +47,3 @@ install.post = [
     "install -Dpm0644 _%{crate} \\",
     "    %{buildroot}/%{zsh_completions_dir}/_%{crate}",
 ]
- 
