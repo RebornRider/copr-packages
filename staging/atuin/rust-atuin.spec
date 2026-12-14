@@ -9,8 +9,8 @@
 %global crate atuin
 
 Name:           rust-atuin
-Version:        18.27.0
-Release:        %autorelease -e 3
+Version:        18.28.0
+Release:        %autorelease -e 1
 Summary:        Atuin - magical shell history
 
 License:        MIT
@@ -80,6 +80,14 @@ install -Dpm0644 _%{crate} \
 
 %if %{with check}
 %check
+# * failing without internet
+# * failing without internet
+# * failing without internet
+# * failing without internet
+# * relies on a debug_assert!, which release builds compile out
+# * flaky: terminal tests share output with parallel tests
+#   (guard_restores_on_drop sees a stray erase)
+# * spawns tmux and kills processes; timing-dependent in build environments
 %{cargo_test -f client,daemon -- --bins -- %{shrink:
     --skip multi_user_test
     --skip registration
