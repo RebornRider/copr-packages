@@ -1,6 +1,6 @@
---- atuin-18.28.0/Cargo.toml	2006-07-24T01:21:28+00:00
-+++ atuin-18.28.0/Cargo.toml	2026-12-14T23:00:32.385992+00:00
-@@ -545,18 +545,6 @@
+--- atuin-18.29.0/Cargo.toml	2006-07-24T01:21:28+00:00
++++ atuin-18.29.0/Cargo.toml	2026-12-19T14:47:15.764431+00:00
+@@ -609,18 +609,6 @@
  
  [target."cfg(unix)".dev-dependencies.portable-pty]
  version = "0.9"
@@ -19,7 +19,7 @@
  
  [lints.clippy]
  as_ptr_cast_mut = "warn"
-@@ -671,3 +659,4 @@
+@@ -735,3 +723,4 @@
  verbose_bit_mask = "warn"
  while_float = "warn"
  wildcard_imports = "warn"
