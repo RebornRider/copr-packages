@@ -1,5 +1,5 @@
 %global forgeurl https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/lyrebird
-%global tag 0.10.1
+%global tag 0.10.2
 Version:        %{tag}
 %global source_date_epoch_from_changelog 0
 %global debug_package %{nil}
@@ -13,15 +13,16 @@ Version:        %{tag}
 # downloads, so these archives must be fetched in a web browser and uploaded
 # to the GitHub release referenced by the mirror macro below, under the
 # exact file names shown. Update these links whenever a tag/ref changes.
+# e.g.
 #
-# Source0  (lyrebird, tag 0.10.1):
-#   https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/lyrebird/-/archive/0.10.1/lyrebird-0.10.1.tar.bz2?ref_type=tags
+# Source0  (lyrebird, tag 0.10.2):
+#   https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/lyrebird/-/archive/0.10.2/lyrebird-0.10.2.tar.bz2?ref_type=tags
 #
 # Source10 (goptlib, tag v1.6.0):
 #   https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/goptlib/-/archive/v1.6.0/goptlib-v1.6.0.tar.bz2?ref_type=tags
 #
-# Source11 (snowflake, tag v2.15.4):
-#   https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/archive/v2.15.4/snowflake-v2.15.4.tar.bz2?ref_type=tags
+# Source11 (snowflake, tag v2.15.5):
+#   https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/snowflake/-/archive/v2.15.5/snowflake-v2.15.5.tar.bz2?ref_type=tags
 #
 # Source12 (webtunnel, tag v0.0.7):
 #   https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/webtunnel/-/archive/v0.0.7/webtunnel-v0.0.7.tar.bz2?ref_type=tags
@@ -40,12 +41,12 @@ Version:        %{tag}
 %global ptpath   gitlab.torproject.org/tpo/anti-censorship/pluggable-transports
 
 %global goptlib_ref    v1.6.0
-%global snowflake_ref  v2.15.4
+%global snowflake_ref  v2.15.5
 %global webtunnel_ref  v0.0.7
 %global ptutil_ref     418f76dcf315
 
 Name:           lyrebird
-Release:        %autorelease -b 2
+Release:        %autorelease -b 1
 Summary:        Tor pluggable transport
 # LICENSE is BSD-2-Clause (Tor/Yawning Angel) AND BSD-3-Clause (Go Authors);
 # LICENSE-GPL3.txt covers bundled GPLv3 code. Statically linked dependencies
