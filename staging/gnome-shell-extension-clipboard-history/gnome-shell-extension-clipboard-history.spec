@@ -1,7 +1,7 @@
 %global extuuid        clipboard-history@alexsaveau.dev
 %global extdir         %{_datadir}/gnome-shell/extensions/%{extuuid}
 %global gschemadir     %{_datadir}/glib-2.0/schemas
-%global gschemafile    org.gnome.shell.extensions.clipboard-indicator.gschema.xml
+%global gschemafile    org.gnome.shell.extensions.clipboard-history.gschema.xml
 %global debug_package  %{nil}
 
 # renovate: datasource=github-releases depName=SUPERCILEX/gnome-clipboard-history
@@ -10,7 +10,7 @@
 
 Name:        gnome-shell-extension-gnome-clipboard-history
 Version:     56
-Release:     %autorelease -b 1 -s git%{shortcommit}
+Release:     %autorelease -b 2 -s git%{shortcommit}
 Summary:     a clipboard manager for GNOME
 
 License:     MIT
