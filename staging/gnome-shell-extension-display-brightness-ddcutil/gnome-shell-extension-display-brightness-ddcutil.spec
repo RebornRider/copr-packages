@@ -5,12 +5,12 @@
 %global debug_package  %{nil}
 
 # renovate: datasource=github-releases depName=daitj/gnome-display-brightness-ddcutil
-%global commit      a177b94d635a1641ba9de625c923f959800047f5
+%global commit      07a786252a9a175998d1bd65da7b6acb9b0b2b1e
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 
 Name:        gnome-shell-extension-gnome-display-brightness-ddcutil
-Version:     59.0.0
-Release:     %autorelease -b 7 -s git%{shortcommit}
+Version:     60.0.0
+Release:     %autorelease -b 1 -s git%{shortcommit}
 Summary:     Display brightness slider for gnome shell using ddcutil backend
 
 License:     GPL-3.0-only
