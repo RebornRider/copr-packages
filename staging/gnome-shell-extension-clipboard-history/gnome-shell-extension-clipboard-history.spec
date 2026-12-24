@@ -5,11 +5,11 @@
 %global debug_package  %{nil}
 
 # renovate: datasource=github-releases depName=SUPERCILEX/gnome-clipboard-history
-%global commit      1d4ef6632c58d9a0368d314587d0aad4f800d771
+%global commit      5e1cf77cd789f60d4dc78d3dea713a0e5cec7180
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 
 Name:        gnome-shell-extension-gnome-clipboard-history
-Version:     1.5.1
+Version:     56
 Release:     %autorelease -b 1 -s git%{shortcommit}
 Summary:     a clipboard manager for GNOME
 
